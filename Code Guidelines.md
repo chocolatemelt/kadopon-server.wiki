@@ -1,7 +1,9 @@
 ## Contributing for Collaborators
+
 This is specifically for collaborators with push access.
 
 ### Branches
+
 General workflow will look like this:
 
 ```
@@ -17,6 +19,7 @@ Create a branch with dev-yourname-feature. This is where you commit your code. Y
 Create a branch for features if none exists, and make sure you merge to that branch before touching master at all. An example of a feature branch is `feature-automation`, where automation would be the feature name. Merge through the pull requests feature in GitHub.
 
 ### Committing
+
 Normal commits should look like the following:
 
 ```
@@ -25,12 +28,14 @@ ex. #1 | contribute file
 ```
 
 Closing commits and merges that close commits should look like the following:
+
 ```
 fixes/resolves #<issue number> | commit message
 ex. resolves #1 | finished contributors
 ```
 
 ### Automation
+
 Automation doesn't handle fixes/resolves/other keywords unless they're being merged into the master branch. When you merge your changes into feature, please make sure you list the fixes you have (just go down the list of your commits being added):
 
 ```
@@ -44,9 +49,11 @@ When merging from feature to master, just copy the fixes into the pull request a
 ## C++
 
 ### Tabs vs. Spaces
+
 2 spaces, no tabs. Make your editor output 2 spaces to a tab.
 
 ### Includes
+
 The first block of includes should be standard libraries, while the second block should be local paths
 and compiled libraries:
 
@@ -60,10 +67,11 @@ and compiled libraries:
 #include <vector>
 
 #include "catch.hpp"
-#include "entityx/entityx.h"
+#include "entt/entt.hpp"
 ```
 
 ### Naming scheme
+
 In following the naming scheme of the STL and Boost, please use snake_case for members:
 
 ```c++
@@ -81,6 +89,7 @@ private:
 ```
 
 ### Class files
+
 Generally try to separate interface from implementation unless it makes sense not to, using the PIMPL
 idiom to achieve true separation of interface from implementation. This means matching header files
 (`hpp`) and class files (`cpp`). Class files should be Pascal case so as to differentiate them from
@@ -96,18 +105,16 @@ ScalingModifierSystem.cpp
 Do not shorten names unless it is common to do so. If you have to ask, then don't shorten it.
 
 ## Javascript / ES6
+
 We have an eslintrc using most of the airbnb defaults - make sure you're using this! Lint often so you don't mess up existing code or contribute differently-formatted code to the existing codebase.
 
 ### Imports
+
 Favor es6 imports whenever possible:
 
 ```js
 import x from "y";
-import {
-	a,
-	b,
-	c,
-} from "alphabet";
+import { a, b, c } from "alphabet";
 import { single } from "multiple";
 ```
 
@@ -121,7 +128,9 @@ import local from "./local";
 ```
 
 ### Tabs and Spaces
+
 2 spaces, no tabs. Make your editor output 2 spaces to a tab.
 
 ### Quotes
+
 Double quotes!

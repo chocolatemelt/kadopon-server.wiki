@@ -1,4 +1,5 @@
 ## ZenHub Introduction
+ZenHub is a tool that we use for issue tracking and organization.
 This is specifically for collaborators with push access, since you'll be able to see the Zenhub integration.
 
 ### Getting Started
@@ -8,33 +9,40 @@ recommended but feel free to get the app if you're more comfortable with it.
 Navigate to the repository and verify that you have a ZenHub tab.
 
 ### Sprints
+In Kadopon, we work in two week sprints and track our sprints (and all the issues associated) on our Zenhub Kanban Board.
 Sprints can be found under Milestones, with the naming scheme `<prefix> Sprint <end date>`.
 
-Currently, we only have one engineering sprint, prefixed `KS`.
+Currently, we only have one engineering sprint prefix, `KS` for `kadopon server`.
 
-### Story Points
-Story points are listed in half-days; that is, a single point is equivalent to an estimated half day of work.
+### Estimates
+`Estimates` on our Zenhub issues denote the amount of time one plans on taking to complete the given issue.
+One point is the equivalent of working for 4 hours. Simply multiply the issue estimate by 4 to see the expected amount of time.
 
-### New Issues
+### Kanban Board
+Our Zenhub Kanban Board separates our issues into six different categories (columns) to clarify where the issue currently stands in our workflow pipeline.
+
+#### New Issues
 Unassigned issues that aren't attached to any sprint.
 
-### Icebox
+#### Icebox
 Issues being saved for a later sprint; these are planned but not important in the short term.
 
-### Backlog
+#### Backlog
 Issues assigned to the current sprint that have not been marked as in progress. These should have an assignee.
 
+#### In Progress
+Issues that are currently being worked on by an assignee(s).
+
+#### Review/QA
+Issues that are pending review/testing (MR/PR is open).
+
+#### Closed
+Issue is completed and merged into master.
+
 ### Epics / Stories / Tasks
-In order from the largest and widest to the smallest and most specific order of work.
+In order from the smallest and most specific to the largest and widest order of work.
 
-**Epic** - something too large to fit within a single sprint, generally without a well-understood idea of
-requirements and time complexity. Epics are generally defined early on and are broken up into stories.
+**Issue** - generally a single smaller task that needs to be completed.
 
-**Story** - something a developer can reliably complete within a sprint, though it's not necessary
-that it actually gets completed within a single sprint. These have story points as noted above and
-generally deliver a subset of the functionality required of the epic it's a part of.
-
-**Task** - generally smaller subsets of a story that define the details of the work being done for
-a story or a literal task being done within the sprint. Tasks shouldn't exceed the bounds of the
-sprint it's created in and should be created by the assignee of the story.
+**Epic** - a larger task that requires multiple `issues` to be completed in order to complete.
 

@@ -39,7 +39,7 @@ Issues that are pending review/testing (MR/PR is open).
 #### Closed
 Issue is completed and merged into master.
 
-### Epics / Stories / Tasks
+### Issues / Epics
 In order from the smallest and most specific to the largest and widest order of work.
 
 **Issue** - generally a single smaller task that needs to be completed.
